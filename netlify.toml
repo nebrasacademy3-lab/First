@@ -4,3 +4,14 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# Keep the /folder page out of Google and other search engines
+[[headers]]
+  for = "/folder"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive, nosnippet, noimageindex"
+
+[[headers]]
+  for = "/folder/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive, nosnippet, noimageindex"
